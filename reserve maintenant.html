@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Réservation | Gaming Zone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- LIAISON CSS -->
+    <link rel="stylesheet" href="reserve maintenant.css">
+
+    <!-- GOOGLE FONTS -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="small-header">
+        <nav>
+            <h1>Gaming Zone</h1>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="jeux.html">Jeux</a></li>
+                <li><a href="tarif.html">Tarifs</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <h2>Réserver une session</h2>
+            <p>Choisis ton jeu, ta durée et viens jouer 🎮</p>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title">Formulaire de réservation</h2>
+        <form action="reservation.pp" method="POST" class="reservation-form"></form>
+        <form class="reservation-form">
+            <input type="text" placeholder="Nom et prénom" required>
+            <input type="tel" placeholder="Téléphone" required>
+
+            <select required>
+                <option value="">Choisir un jeu</option>
+                <option>FIFA</option>
+                <option>Call of Duty</option>
+                <option>GTA V</option>
+                <option>PES</option>
+            </select>
+
+            <select required>
+                <option value="">Durée de jeu</option>
+                <option>1 Heure</option>
+                <option>2 Heures</option>
+                <option>Illimité</option>
+            </select>
+
+            <input type="date" required>
+            <input type="time" required>
+
+            <textarea placeholder="Message (optionnel)"></textarea>
+
+            <button type="submit">Confirmer la réservation</button>
+        </form>
+        <!-- MESSAGE DE REMERCIEMENT (CACHÉ AU DÉPART) -->
+        <div class="success-message" id="successMessage">
+            <h3>🎉 Merci pour votre réservation !</h3>
+            <p>
+                Votre demande a bien été envoyée.<br>
+                Nous vous contacterons très rapidement pour confirmer votre session.
+            </p>
+        </div>
+        <script>
+            document.getElementById("reservationForm").addEventListener("submit", function (e) {
+                e.preventDefault(); // empêche le rechargement
+
+                // cacher le formulaire
+                this.style.display = "none";
+
+                // afficher le message de remerciement
+                document.getElementById("successMessage").style.display = "block";
+            });
+        </script>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Gaming Zone – Réservation</p>
+    </footer>
+
+    <!-- BOUTON WHATSAPP -->
+    <a href="https://wa.me/242065690111" class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+
+</html>

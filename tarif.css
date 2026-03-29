@@ -1,0 +1,178 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================== GLOBAL ===================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #ffffff;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    background: url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f') center/cover no-repeat;
+    position: relative;
+}
+
+.small-header {
+    height: 60vh;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+}
+
+/* ===================== NAV ===================== */
+nav {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+nav h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    color: #00f7ff;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00f7ff;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+    position: relative;
+    z-index: 2;
+    height: calc(60vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 48px;
+    color: #00f7ff;
+    text-shadow: 0 0 20px #00f7ff;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ===================== SECTIONS ===================== */
+section {
+    padding: 80px 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 36px;
+    color: #00f7ff;
+    margin-bottom: 50px;
+}
+
+/* ===================== TARIFS ===================== */
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.price-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    transition: 0.4s;
+}
+
+.price-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 0 30px rgba(0,247,255,0.6);
+}
+
+.price-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00f7ff;
+    margin-bottom: 10px;
+}
+
+.price-card p {
+    margin-bottom: 15px;
+}
+
+.price-card span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00f7ff;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    background: #050816;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+}
+* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    color:#000;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 0 25px rgba(37,211,102,0.8);
+    transition:0.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
